@@ -8,11 +8,14 @@ Installing the game is as easy as playing it (Very difficult). Let's get started
 
 # Windows
 
-the usual
+1) Unzip the download. Enter application32 if you have a 32-bit system, or application64 if you have a 64-bit system.
+2) run secretlands.exe.
+
+Saves and screenshots go in the same folder as secretlands.exe.
 
 # macOS
 
-As of 1.5.0, Java 8 is no longer provided by the game, you'll need to install it yourself if you haven't already from [here](https://www.java.com/en/download/mac_download.jsp). A .url shortcut is also provided in the DMG file.
+As of Omega 1.5.0, Java 8 is no longer provided by the game, you'll need to install it yourself if you haven't already from [here](https://www.java.com/en/download/mac_download.jsp). A .url shortcut is also provided in the DMG file.
 
 1) Open the .DMG file by double clicking.
 2) Drag the .app into the provided Application alias.
