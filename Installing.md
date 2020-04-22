@@ -27,4 +27,7 @@ Screenshots and saves are saved to the folder found at `/Users/[you]/Library/App
 
 # Linux
 
-come on you're smart you can do this
+1) Download the provided Linux ZIP
+2) Extract it, there will be 4 folders depending on your OS
+3) `chmod` the "program" to make it executable
+4) Run it
