@@ -8,6 +8,8 @@ Installing the game is as easy as playing it (Very difficult). Let's get started
 
 # Windows
 
+As of Omega 1.5.1, Java 8 is no longer provided by the game, you'll need to install it yourself if you haven't already.
+
 1) Unzip the download. Enter application32 if you have a 32-bit system, or application64 if you have a 64-bit system.
 2) run secretlands.exe.
 
