@@ -22,8 +22,8 @@ As of Omega 1.5.0, Java 8 is no longer provided by the game, you'll need to inst
 1) Open the .DMG file by double clicking.
 2) Drag the .app into the provided Application alias.
 3) Open the application folder.
-4a) FIRST TIME ONLY: Right click the .app and click "Open", then click "Open"
-4b) Any time after first: double click like normal
+4) FIRST TIME ONLY: Right click the .app and click "Open", then click "Open"
+5) Any time after first: double click like normal
 
 Screenshots and saves are saved to the folder found at `/Users/[you]/Library/Application Support/TeamCstudios/SecretLands`
 
